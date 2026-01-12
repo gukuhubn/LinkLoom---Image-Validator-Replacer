@@ -1,0 +1,5 @@
+{
+  "name": "LinkLoom - Image Validator & Replacer",
+  "description": "A professional tool to batch validate image URLs and automatically find relevant replacements for broken links using Google Custom Search API.",
+  "requestFramePermissions": []
+}
